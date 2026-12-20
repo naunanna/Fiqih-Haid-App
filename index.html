@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Fiqih Haid</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%8C%B8%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#fdf1f6">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#fdf1f6;--card:#fff;--ink:#3a2240;--mute:#7a6180;--line:#f0d3e2;--ac:#c2336d;--onac:#fff;--acbg:#fde6ef;--lil:#efe7fb;--lilink:#5b3d99;--ok:#1f7a65;--okbg:#e2f5ee;--kh:#845412;--khbg:#fff0cc;--sh:0 6px 20px rgba(194,51,109,.09);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1f1120;--card:#2b1a2c;--ink:#f7e8f1;--mute:#c9aac2;--line:#4a2f49;--ac:#ff8fbd;--onac:#2a1226;--acbg:#44202f;--lil:#33264d;--lilink:#cdb8ff;--ok:#7fd6bb;--okbg:#1b3a33;--kh:#f1cf7a;--khbg:#3a2d10;--sh:none}}
+:root[data-theme="dark"]{--bg:#1f1120;--card:#2b1a2c;--ink:#f7e8f1;--mute:#c9aac2;--line:#4a2f49;--ac:#ff8fbd;--onac:#2a1226;--acbg:#44202f;--lil:#33264d;--lilink:#cdb8ff;--ok:#7fd6bb;--okbg:#1b3a33;--kh:#f1cf7a;--khbg:#3a2d10;--sh:none}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 Nunito,system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:22px 16px 56px}
+h1{font:700 2.1rem/1.15 Fraunces,Georgia,serif;margin:6px 0 6px;color:var(--ink)}
+.orn{color:var(--ac);font-size:1.5rem;margin-right:2px}
+.sub{color:var(--mute);margin:0 0 20px;font-size:.98rem;line-height:1.6}
+nav{display:flex;gap:8px;margin-bottom:20px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav button{flex:0 0 auto;padding:9px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);color:var(--mute);font:700 .92rem Nunito,sans-serif;white-space:nowrap;cursor:pointer}
+nav button[aria-selected=true]{background:var(--ac);border-color:var(--ac);color:var(--onac)}
+:focus-visible{outline:3px solid var(--lilink);outline-offset:2px}
+input[type=search],input[type=number],input[type=date],input[type=time],select{width:100%;padding:12px 16px;border:1.5px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font:inherit}
+input:focus,select:focus{border-color:var(--ac)}
+details{background:var(--card);border:1.5px solid var(--line);border-radius:18px;margin:10px 0;box-shadow:var(--sh)}
+details[open]{border-color:var(--ac)}
+summary{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 18px;font:700 1.06rem/1.4 Fraunces,Georgia,serif;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:none;width:28px;height:28px;border-radius:50%;background:var(--acbg);color:var(--ac);display:grid;place-items:center;font:700 1.2rem/1 Nunito,sans-serif}
+details[open] summary::after{content:"\2212"}
+.body{padding:0 18px 18px}
+.body p{margin:.5em 0}.body ul{padding-left:22px;margin:.5em 0}.body li{margin:.35em 0}.body li::marker{color:var(--ac)}
+.dalil{color:var(--mute);font-size:.94rem}
+.kh{background:var(--khbg);color:var(--kh);border-radius:999px;padding:2px 10px;font-weight:700;font-size:.82rem}
+label{display:block;font-weight:700;margin:16px 0 6px}
+.row{display:flex;gap:10px}.row>div{flex:1}
+.res{margin-top:20px;padding:16px 18px;border-radius:18px;background:var(--acbg);border:1.5px solid var(--ac)}
+.res.ok{background:var(--okbg);border-color:var(--ok)}
+.res strong{display:block;font:700 1.15rem Fraunces,Georgia,serif;margin-bottom:4px}
+.res ul{margin:.5em 0 0;padding-left:20px}.res li{margin:.3em 0}
+.res a{color:var(--lilink);font-weight:700}
+.note{font-size:.9rem;color:var(--mute);margin-top:18px;padding:12px 16px;background:var(--lil);border-radius:14px;line-height:1.6}
+.cols{display:grid;gap:14px}
+@media(min-width:620px){.cols{grid-template-columns:1fr 1fr}}
+.box{border-radius:18px;padding:16px 18px}
+.box h2{font:700 1.12rem Fraunces,Georgia,serif;margin:0 0 8px}
+.box.no{background:var(--acbg)}.box.no h2{color:var(--ac)}
+.box.yes{background:var(--okbg)}.box.yes h2{color:var(--ok)}
+.box.kx{background:var(--khbg);margin-top:14px}.box.kx h2{color:var(--kh)}
+.box ul{margin:0;padding-left:20px}.box li{margin:.3em 0}
+.empty{color:var(--mute);padding:20px 0}
+.btn{margin-top:14px;padding:11px 22px;border:0;border-radius:999px;background:var(--ac);color:var(--onac);font:700 1rem Nunito,sans-serif;cursor:pointer}
+.btn.alt{background:none;border:1.5px solid var(--ac);color:var(--ac)}
+.lk{border:0;background:none;color:var(--lilink);font:700 .9rem Nunito,sans-serif;cursor:pointer;text-decoration:underline;margin-left:8px}
+ul.cl{list-style:none;padding:0}ul.cl li{padding:10px 0;border-bottom:1px dashed var(--line)}
+.g3{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.err{color:var(--ac);font-weight:700}
+section>p:first-child{margin-top:0}
+.credit{margin:22px 0 0;text-align:center;font-size:.8rem;line-height:1.5;color:var(--mute)}
+.credit b{display:block;font-weight:700;color:var(--ink)}
+.foot{margin-top:32px;padding:12px 14px;border-radius:14px;background:var(--lil);font-size:.72rem;line-height:1.55}
+.foot h2{font:700 .82rem Fraunces,Georgia,serif;margin:0 0 4px;color:var(--lilink)}
+.foot p{margin:.5em 0}
+.foot a{color:var(--lilink);font-weight:700;white-space:nowrap}
+@media(prefers-reduced-motion:no-preference){nav button,.btn{transition:background .15s,color .15s}}
+</style>
+</head>
+<body>
+<main>
+<h1><span class="orn" aria-hidden="true">✿</span> Fiqih Haid</h1>
+<p class="sub">Merujuk pada pendapat yang dikuatkan Syaikhul Islam Ibnu Taimiyyah, Syaikh Ibnu Baz, Syaikh Ibnu Utsaimin <i>rahimahumullah</i>, dan Lajnah Daimah, dengan catatan khilaf.</p>
+<nav role="tablist">
+<button role="tab" aria-selected="true" data-t="materi">Materi</button>
+<button role="tab" aria-selected="false" data-t="cek">Cek darah</button>
+<button role="tab" aria-selected="false" data-t="siklus">Siklus</button>
+<button role="tab" aria-selected="false" data-t="shalat">Shalat saat suci</button>
+<button role="tab" aria-selected="false" data-t="qadha">Qadha puasa</button>
+<button role="tab" aria-selected="false" data-t="nifas">Nifas</button>
+</nav>
+
+<section id="materi">
+<input type="search" id="q" placeholder="Cari topik, misalnya mandi, mushaf, kaffarah, nifas" aria-label="Cari materi">
+<div id="list"></div>
+</section>
+
+<section id="cek" hidden>
+<p>Alat bantu ini menilai darah dari kebiasaan haid dan ciri darah Anda, bukan dari angka baku, sesuai petunjuk hadits-hadits yang shahih.</p>
+<label for="d">Sudah berapa hari darah keluar?</label>
+<input type="number" id="d" min="0" step="any" placeholder="Hari">
+<label for="k">Kebiasaan lama haid Anda (hari, kosongkan jika tidak ada)</label>
+<input type="number" id="k" min="0" step="any" placeholder="Hari">
+<label for="c">Ciri darah</label>
+<select id="c"><option value="h">Seperti darah haid (pekat, kehitaman, berbau)</option><option value="i">Seperti darah istihadhah (merah segar, encer, tanpa bau khas)</option><option value="x">Sulit dibedakan</option></select>
+<label for="cn">Kondisi khusus</label>
+<select id="cn"><option value="">Tidak ada</option><option value="h">Sedang hamil</option><option value="o">Memakai obat penunda haid atau KB</option></select>
+<div id="out" aria-live="polite"></div>
+<p class="note">Ini gambaran awal, bukan fatwa. Siklus tidak teratur, darah terus-menerus, atau kondisi khusus (hamil, nifas, KB) perlu ditanyakan kepada ahli ilmu yang terpercaya. Jika darah sangat banyak, berkepanjangan, atau disertai nyeri hebat dan lemas, periksakan juga ke dokter (<a href="#" data-go="Kapan perlu ke dokter">tanda bahaya</a>).</p>
+</section>
+
+<section id="siklus" hidden>
+<p>Catat setiap haid. Kebiasaan Anda dihitung otomatis dan menjadi dasar penentuan istihadhah.</p>
+<div class="note" style="margin-top:0"><b>Peringatan:</b> data hanya tersimpan di peramban perangkat ini. Data bisa hilang jika data peramban dibersihkan atau Anda berganti perangkat. Cadangkan secara berkala lewat bagian "Data saya" di bawah.</div>
+<div class="g3"><div><label for="cs">Mulai darah</label><input type="date" id="cs"></div><div><label for="ce">Darah berhenti (suci)</label><input type="date" id="ce"></div></div>
+<button class="btn" id="add">Simpan catatan</button> <span id="cm" class="err" aria-live="polite"></span>
+<div id="cst"></div>
+<ul class="cl" id="cl"></ul>
+<div class="note" id="bkbox"><b>Data saya</b><br>Cadangan mencakup catatan siklus, qadha puasa, nifas, dan jadwal shalat, disimpan sebagai berkas kecil. Memulihkan data akan mengganti isi di perangkat ini.<br>
+<button class="btn" id="bk" hidden>Cadangkan data</button> <button class="btn alt" id="rs">Pulihkan data</button>
+<button class="btn alt" id="hp" type="button">Hapus semua data</button>
+<div id="hc" hidden style="margin-top:12px"><b>Yakin?</b> Semua catatan siklus, qadha puasa, nifas, jadwal shalat, dan lokasi akan dihapus dari perangkat ini dan tidak bisa dikembalikan, kecuali Anda punya berkas cadangan.<br><button class="btn" id="hy" type="button">Ya, hapus</button> <button class="btn alt" id="hn" type="button">Batal</button></div>
+<input type="file" id="rf" accept=".json,application/json" hidden>
+<p id="bm" aria-live="polite" style="margin:10px 0 0;font-weight:700"></p></div>
+</section>
+
+<section id="qadha" hidden>
+<p>Hitung qadha puasa Ramadhan yang ditinggalkan karena haid dan nifas. Qadha dikerjakan setelah Ramadhan; Aisyah menundanya hingga Sya’ban, tetapi menyegerakan lebih baik.</p>
+<div class="g3"><div><label for="qt">Total hari yang harus diqadha</label><input type="number" id="qt" min="0" placeholder="Hari"></div><div><label for="qd">Sudah diqadha</label><input type="number" id="qd" min="0" placeholder="Hari"></div></div>
+<label for="qr">Awal Ramadhan berikutnya (perkiraan 8 Februari 2027, sesuaikan dengan pengumuman resmi)</label>
+<input type="date" id="qr" value="2027-02-08">
+<button class="btn alt" id="qp">Tambah 1 hari sudah diqadha</button>
+<div id="qo" aria-live="polite"></div>
+<p class="note">Jangan berpuasa pada Idul Fitri, Idul Adha, dan hari tasyriq (11 sampai 13 Dzulhijjah). Jika qadha tertunda hingga Ramadhan berikutnya, tanyakan ahli ilmu tentang kewajiban tambahan.</p>
+</section>
+
+<section id="nifas" hidden>
+<p>Nifas maksimal 40 hari, tanpa batas minimal.</p>
+<label for="nl">Tanggal melahirkan</label><input type="date" id="nl">
+<label for="nb">Tanggal darah berhenti (kosongkan jika masih keluar)</label><input type="date" id="nb">
+<div id="no" aria-live="polite"></div>
+<p class="note">Keguguran: jika janin sudah berbentuk manusia, darahnya nifas; jika belum, istihadhah. Tanyakan ahli ilmu tentang usia kehamilan.</p>
+</section>
+
+<section id="shalat" hidden>
+<p>Tentukan shalat yang wajib dikerjakan atau diqadha. Jadwal shalat bisa terisi otomatis dari lokasi Anda.</p>
+<div class="note" style="margin-top:0"><b>Jadwal otomatis</b>
+<label for="kt">Kota</label><select id="kt"><option value="">Pilih kota</option></select>
+<button class="btn alt" id="gp" type="button">Gunakan lokasi saya</button>
+<label for="mt">Metode hitung</label><select id="mt"><option value="kemenag">Kemenag RI (Subuh 20 derajat, Isya 18 derajat)</option><option value="umm">Umm al-Qura (Subuh 18,5 derajat, Isya 90 menit setelah Maghrib)</option></select>
+<p id="pj" aria-live="polite" style="margin:10px 0 0"></p></div>
+<label for="pm">Keadaan</label>
+<select id="pm"><option value="s">Saya baru suci</option><option value="h">Haid baru datang</option></select>
+<div class="g3"><div><label for="pt">Jam kejadian</label><input type="time" id="pt"></div><div><label for="pr">Waktu satu rakaat (menit)</label><input type="number" id="pr" value="2" min="1"></div></div>
+<div class="g3">
+<div><label for="fj">Subuh</label><input type="time" id="fj"></div><div><label for="sy">Terbit matahari</label><input type="time" id="sy"></div>
+<div><label for="dz">Dzuhur</label><input type="time" id="dz"></div><div><label for="as">Ashar</label><input type="time" id="as"></div>
+<div><label for="mg">Maghrib</label><input type="time" id="mg"></div><div><label for="is">Isya</label><input type="time" id="is"></div>
+</div>
+<div id="po" aria-live="polite"></div>
+<p class="note">Isya dihitung sampai Subuh. Sebagian ulama membatasi pilihan sampai tengah malam, jadi jika suci lewat tengah malam, tanyakan ahli ilmu.</p>
+</section>
+
+<aside class="foot" aria-label="Catatan penting">
+<h2>Catatan penting</h2>
+<p>Aplikasi ini hanya alat bantu belajar dan bisa saja keliru, baik dalam isi hukum, kutipan dalil, maupun hasil perhitungan. Ia bukan fatwa dan tidak menggantikan ustadz atau ustadzah. Untuk kasus pribadi, terutama istihadhah, siklus tidak teratur, hamil, nifas, dan haji, tanyakan langsung kepada ahli ilmu yang Anda percaya. Beberapa masalah memang diperselisihkan ulama dan ditandai <span class="kh">Khilaf</span>.</p>
+<p>Jika Anda menemukan kesalahan, dalil yang kurang tepat, atau punya saran, silakan kirim koreksi lewat email: <a href="mailto:nunkie.shine@gmail.com?subject=Koreksi%20Aplikasi%20Fiqih%20Haid">nunkie.shine@gmail.com</a>. Setiap masukan insya Allah akan kami baca dan perbaiki.</p>
+</aside>
+<p class="credit">Disusun oleh:<b>Nanik Ummu Yusuf Ibrahim</b></p>
+</main>
+
+<script>
+const topics=[
+["Metode dan catatan penting","<p>Ringkasan ini berpegang pada dalil yang shahih dari Al-Qur’an dan sunnah sesuai pemahaman para sahabat, dan tidak menetapkan batas angka tanpa dalil. Rujukan tarjih utama: Syaikhul Islam Ibnu Taimiyyah (<i>Majmu’ Fatawa</i>), Syaikh Abdul Aziz bin Baz, Syaikh Muhammad bin Shalih Al-Utsaimin (termasuk <i>Risalah fid-Dima’ ath-Thabi’iyyah lin-Nisa’</i>) <i>rahimahumullah</i>, dan Lajnah Daimah (lembaga fatwa Kerajaan Arab Saudi).</p><p>Masalah yang diperselisihkan ditandai <span class='kh'>Khilaf</span>. Ini bukan pengganti fatwa: tanyakan kasus pribadi kepada ahli ilmu yang terpercaya.</p>"],
+["Pengertian dan dalil","<p>Haid adalah darah alami yang keluar dari rahim wanita sehat pada waktu tertentu, bukan karena penyakit atau persalinan.</p><p class='dalil'>QS. Al-Baqarah: 222. Sabda Nabi ﷺ kepada Aisyah: ini sesuatu yang Allah tetapkan atas putri-putri Adam (HR. Bukhari dan Muslim).</p>"],
+["Haid pertama dan tanda baligh","<p>Haid adalah salah satu tanda baligh pada perempuan. Sejak haid pertama, seorang muslimah terkena kewajiban syariat sepenuhnya.</p><ul><li><b>Tanda baligh:</b> keluar mani (mimpi basah), haid, atau mencapai usia 15 tahun menurut jumhur ulama. Para ulama berdalil dengan hadits Ibnu Umar: ia tidak diizinkan ikut perang Uhud di usia 14 tahun, lalu diizinkan di usia 15 tahun (HR. Bukhari dan Muslim). <span class='kh'>Khilaf</span> Sebagian ulama juga menjadikan tumbuhnya rambut kemaluan sebagai tanda baligh, sebagian lain tidak.</li><li><b>Tidak ada batas usia minimal haid.</b> Haid yang datang sebelum usia 15 tahun sudah menjadikannya baligh.</li><li><b>Yang wajib sejak itu:</b> shalat lima waktu, puasa Ramadhan, menutup aurat dan memakai khimar. Sabda Nabi ﷺ: Allah tidak menerima shalat wanita yang sudah haid kecuali dengan khimar (HR. Abu Dawud dan Tirmidzi, dishahihkan Syaikh Al-Albani).</li><li>Setelah darah berhenti, wajib mandi, lalu mulai shalat dan berpuasa.</li><li>Sebelum baligh, anak belum diwajibkan tetapi dilatih. Nabi ﷺ memerintahkan anak shalat pada usia tujuh tahun (HR. Abu Dawud).</li></ul><p><b>Untuk ibu yang mendampingi putrinya:</b> jelaskan haid sebagai ketetapan Allah, bukan aib. Ajarkan cara mandi, memakai pembalut, dan mencatat tanggal. Siapkan perlengkapan sebelum haid pertama datang, ajarkan yang dilarang dan dibolehkan, dan beri tahu bahwa ia boleh bertanya kapan pun.</p>"],
+["Usia, lama haid, dan masa suci","<p>Yang dikuatkan Syaikhul Islam Ibnu Taimiyyah, Syaikh Ibnu Baz, dan Syaikh Ibnu Utsaimin: <b>tidak ada batas pasti</b> untuk usia haid, lama haid minimal dan maksimal, maupun masa suci minimal antara dua haid. Alasannya, Allah mengaitkan hukum dengan adanya haid dan suci (QS. Al-Baqarah: 222, “sampai mereka suci”), dan tidak ada hadits shahih yang menetapkan angka.</p><ul><li>Acuan: <b>kebiasaan wanita</b> dan <b>ciri darah</b>.</li><li>Darah yang berlangsung terus-menerus jauh melampaui kebiasaan umum dihukumi istihadhah (lihat topik istihadhah).</li><li>Wanita bisa suci beberapa hari lalu haid lagi; masing-masing punya hukum sendiri.</li></ul><p><span class='kh'>Khilaf</span> Perbandingan angka mazhab: Syafi’i dan Hanbali 24 jam sampai 15 hari; Hanafi 3 sampai 10 hari; Maliki tanpa batas minimal. Angka-angka ini hasil ijtihad penelusuran kebiasaan, bukan nash.</p>"],
+["Ciri darah dan tanda suci","<ul><li>Darah haid biasanya pekat, kehitaman, dan berbau khas. Merah, kuning, atau keruh pada masa haid juga dihukumi haid.</li><li>Cairan kuning atau keruh <b>setelah suci</b> bukan haid (HR. Bukhari dan Abu Dawud dari Ummu Athiyyah).</li><li>Tanda suci: keluarnya cairan putih (<i>al-qashshah al-baidha’</i>) atau darah kering sempurna. Kapas bersih tanpa bercak darah atau warna.</li><li>Para wanita pada zaman Aisyah mengirim kapas berbercak kuning dan dijawab: jangan terburu-buru sampai melihat cairan putih (atsar Aisyah, disebut Bukhari).</li></ul>"],
+["Yang dilarang dan yang dibolehkan","<div class='cols'><div class='box no'><h2>Dilarang saat haid</h2><ul><li>Shalat (gugur, tidak diqadha)</li><li>Puasa (batal, wajib diqadha)</li><li>Thawaf di Ka’bah</li><li>Jima’ di kemaluan (juga haram di dubur kapan pun)</li><li>Menyentuh mushaf secara langsung</li><li>Berdiam di masjid (menurut jumhur)</li><li>I’tikaf</li><li>Menalak istri yang sedang haid (talak bid’ah, haram)</li></ul></div><div class='box yes'><h2>Tetap boleh</h2><ul><li>Dzikir, doa, shalawat, istighfar</li><li>Membaca Al-Qur’an tanpa menyentuh mushaf (hafalan, layar ponsel, atau dengan penghalang)</li><li>Mendengar Al-Qur’an dan kajian</li><li>Bercumbu dan bermesraan, selain jima’</li><li>Tidur seranjang, makan, minum, dan bergaul seperti biasa</li><li>Melintas di masjid jika aman dari tetesan darah</li><li>Menghadiri shalat Id dan majelis dzikir, tanpa masuk tempat shalat</li><li>Semua amalan haji kecuali thawaf</li><li>Sedekah, silaturahim, dan amal baik lain</li></ul></div></div><div class='box kx'><h2>Masalah khilaf yang mu’tabar</h2><ul><li>Menyentuh mushaf: Syaikh Al-Albani dan Zhahiriyyah membolehkan, jumhur dan Lajnah Daimah melarang.</li><li>Berdiam di masjid: Syaikh Al-Albani dan Imam Ibnu Hazm membolehkan jika aman dari najis.</li><li>Kaffarah jima’ saat haid: diwajibkan atau dianjurkan sebagian ulama, dinilai tidak kuat dalilnya oleh yang lain.</li><li>Jatuhnya talak saat haid.</li></ul></div><p class='dalil'>Dalil ringkas: QS. Al-Baqarah: 222. Sabda Nabi ﷺ: lakukan segala sesuatu kecuali nikah (jima’) (HR. Muslim). Nabi ﷺ bersandar di pangkuan Aisyah yang sedang haid dan membaca Al-Qur’an (HR. Bukhari dan Muslim). Wanita haid dianjurkan menghadiri shalat Id dan menjauhi tempat shalat (HR. Bukhari dan Muslim dari Ummu Athiyyah). Tubuh wanita haid tidak najis. Sujud tilawah dan sujud syukur tidak ada dalil larangan khusus; sebagian ulama menganjurkan bersuci. Rincian tiap masalah ada di topik berikutnya.</p>"],
+["Membaca Al-Qur’an dan menyentuh mushaf","<ul><li><b>Membaca tanpa menyentuh mushaf</b> boleh menurut Syaikhul Islam Ibnu Taimiyyah, Syaikh Ibnu Baz, dan Lajnah Daimah. Hadits larangan (<i>la taqra’ul-haid wal-junub...</i>) dinilai lemah, sedangkan junub berbeda karena masa junub singkat.</li><li>Syaikh Ibnu Utsaimin membolehkan saat ada kebutuhan: khawatir lupa hafalan, mengajar, belajar, ujian, ruqyah, atau dzikir rutin.</li><li><b>Menyentuh mushaf</b> langsung dilarang menurut Syaikh Ibnu Baz, Syaikh Ibnu Utsaimin, dan Lajnah Daimah (QS. Al-Waqi’ah: 79 dan surat Amr bin Hazm). Boleh dengan penghalang (kain, sarung tangan, penjepit), membaca di layar ponsel, atau memegang kitab tafsir yang tafsirnya dominan.</li><li>Menulis ayat tanpa menyentuh hurufnya boleh jika perlu.</li></ul><p><span class='kh'>Khilaf</span> Syaikh Al-Albani dan Zhahiriyyah membolehkan menyentuh mushaf; jumhur dan Lajnah Daimah melarang.</p>"],
+["Masjid","<ul><li>Berdiam: dilarang menurut jumhur, Syaikh Ibnu Baz, dan Lajnah Daimah.</li><li>Melintas: boleh jika aman dari tetesan darah. Nabi ﷺ menyuruh Aisyah yang haid mengambil khumrah (sajadah kecil) dari masjid (HR. Muslim).</li></ul><p><span class='kh'>Khilaf</span> Syaikh Al-Albani dan Imam Ibnu Hazm membolehkan berdiam jika aman dari najis, karena hadits larangan dinilai lemah.</p>"],
+["Jima’ saat haid dan kaffarahnya","<ul><li>Haram menjima’ istri di kemaluan saat haid sampai ia suci dan mandi (QS. Al-Baqarah: 222). Jima’ di dubur haram kapan pun.</li><li>Pelakunya wajib bertaubat. Jika karena lupa, dipaksa, atau tidak tahu hukumnya, tidak berdosa dan tidak ada kaffarah.</li><li>Kaffarah bagi yang sengaja: sedekah satu dinar (darah merah) atau setengah dinar (darah kuning) (HR. Ahmad dan penulis Sunan dari Ibnu Abbas).</li><li>Suami yang membayarnya.</li></ul><p><span class='kh'>Khilaf</span> Sebagian ulama mewajibkan atau menganjurkannya; yang lain menilai hadits ini bermasalah sehingga cukup taubat.</p>"],
+["Shalat","<ul><li>Shalat gugur selama haid dan <b>tidak diqadha</b> (HR. Bukhari dan Muslim dari Aisyah dan Mu’adzah).</li><li>Haid datang setelah waktu shalat masuk dan ia belum shalat: mayoritas ulama dan Lajnah Daimah menyatakan shalat itu diqadha setelah suci. Sebagian ulama tidak mewajibkan bila ia tidak menunda-nunda.</li><li>Suci dengan sisa waktu satu rakaat: shalat waktu itu wajib dikerjakan. Hadits: siapa mendapat satu rakaat sebelum waktu habis, ia mendapat shalat itu (HR. Bukhari dan Muslim).</li><li><span class='kh'>Khilaf</span> Apakah shalat sebelumnya yang bisa dijamak (Zuhur-Ashar, Maghrib-Isya) juga wajib. Lebih hati-hati dengan menunaikan keduanya.</li><li>Jangan menunda mandi sehingga waktu shalat terlewat.</li></ul>"],
+["Qadha shalat karena haid","<p>Empat keadaan yang sering ditanyakan:</p><ul><li><b>Shalat yang terlewat selama haid:</b> tidak diqadha. Aisyah dan Mu’adzah meriwayatkan bahwa wanita haid diperintah mengqadha puasa, tidak mengqadha shalat (HR. Bukhari dan Muslim).</li><li><b>Haid datang setelah waktu shalat masuk dan belum shalat:</b> mayoritas ulama dan Lajnah Daimah mewajibkan qadha setelah suci. <span class='kh'>Khilaf</span> Sebagian ulama tidak mewajibkannya jika ia tidak menunda-nunda. Sikap hati-hati: qadha.</li><li><b>Suci dengan sisa waktu minimal satu rakaat:</b> shalat waktu itu wajib dikerjakan (HR. Bukhari dan Muslim: siapa mendapat satu rakaat sebelum waktu habis, ia mendapat shalat itu). <span class='kh'>Khilaf</span> Untuk shalat sebelumnya yang bisa dijamak (Dzuhur dengan Ashar, Maghrib dengan Isya), ulama berbeda pendapat. Lebih hati-hati dengan mengerjakannya juga.</li><li><b>Suci setelah waktu shalat habis:</b> shalat waktu itu tidak wajib. Kerjakan shalat berikutnya saat masuk waktu.</li></ul><p>Shalat yang sudah dikerjakan sebelum haid datang tidak perlu diulang. Gunakan tab <b>Shalat saat suci</b> untuk menghitung dengan jadwal setempat.</p>"],
+["Darah keluar saat shalat atau setelah berwudhu","<ul><li><b>Haid datang di tengah shalat:</b> shalatnya terputus dan ia keluar dari shalat. Perlu tidaknya diqadha mengikuti pembahasan di topik “Qadha shalat karena haid”: mayoritas ulama mewajibkan qadha setelah suci, sebagian tidak jika ia tidak menunda-nunda.</li><li><b>Darah haid keluar setelah berwudhu:</b> ia tidak lagi diwajibkan shalat. Setelah suci ia mandi.</li><li><b>Darah istihadhah keluar saat shalat atau setelah wudhu:</b> tidak membatalkan shalat jika ia sudah membersihkan darah, memasang pembalut, dan berwudhu setelah masuk waktu. Ia boleh melanjutkan shalatnya. Setiap masuk waktu fardhu berikutnya, ia berwudhu lagi.</li><li><b>Ragu apakah darah itu haid:</b> kembali pada kebiasaan dan ciri darah. Jika ragu setelah suci yang jelas, ia tetap shalat. Yang yakin tidak hilang karena ragu.</li><li>Cairan keruh atau bercak kecil setelah suci yang jelas bukan haid, jadi tidak menghalangi shalat (hadits Ummu Athiyyah).</li></ul>"],
+["Puasa","<ul><li>Haid membatalkan puasa, walaupun datang sesaat sebelum maghrib. Puasa itu wajib diqadha.</li><li>Jika suci sebelum fajar, puasanya sah walau mandi setelah fajar.</li><li>Diqadha setelah Ramadhan. Aisyah menunda qadha hingga Sya’ban (HR. Bukhari dan Muslim); sebaiknya disegerakan.</li><li>Mengonsumsi obat penunda haid agar bisa puasa penuh: boleh jika aman, tetapi mengikuti ketetapan Allah lebih utama (Syaikh Ibnu Utsaimin).</li></ul>"],
+["Haji, umrah, dan shalat Id","<ul><li>Wanita haid boleh berihram dan mengerjakan semua manasik, kecuali thawaf dan shalat (HR. Bukhari dan Muslim, kisah Aisyah). Sebelum ihram, ia disunnahkan mandi.</li><li>Thawaf wada’ gugur bagi wanita haid (HR. Bukhari dan Muslim dari Ibnu Abbas).</li><li>Thawaf ifadhah harus ditunda sampai suci jika memungkinkan. Jika tidak bisa, tanyakan ahli ilmu (ada pembahasan darurat dalam fatwa Syaikhul Islam Ibnu Taimiyyah dan Lajnah Daimah).</li><li>Shalat Id: wanita haid dianjurkan hadir, menyaksikan kebaikan dan doa kaum muslimin, serta menjauhi tempat shalat.</li></ul>"],
+["Mandi setelah haid","<ul><li>Wajib setelah suci, dengan niat dan meratakan air ke seluruh tubuh dan rambut.</li><li>Sunnah: memakai kapas atau kain beraroma wangi (misk) pada bekas darah, dan membersihkan diri sebelum mandi (HR. Bukhari dan Muslim, hadits Asma’ binti Syakal).</li><li>Tayamum jika tidak ada air atau tidak mampu memakainya.</li><li>Pakaian: darah haid najis. Hadits Asma’ binti Abu Bakar: kerik, kucek dengan air, lalu bilas, kemudian boleh dipakai shalat (HR. Bukhari dan Muslim). Bekas yang tersisa dan sulit hilang dimaafkan.</li></ul>"],
+["Istihadhah (darah penyakit)","<p>Darah yang keluar terus-menerus di luar kebiasaan haid, dari pembuluh darah (HR. Bukhari dan Muslim, kisah Fatimah binti Abi Hubaisy). Hukumnya: tetap shalat, puasa, dan boleh berhubungan suami istri. Wanita istihadhah dalam kondisi seperti suci.</p><p>Tiga keadaan:</p><ul><li><b>Mu’tadah</b> (punya kebiasaan): haidnya sebanyak kebiasaan, sisanya istihadhah. Dalilnya sabda Nabi ﷺ kepada Ummu Habibah: diamlah sesuai masa haidmu, lalu mandi (HR. Muslim).</li><li><b>Mumayyizah</b> (tidak punya kebiasaan tetap tetapi bisa membedakan): darah pekat dan kehitaman adalah haid, selain itu istihadhah (HR. Abu Dawud dan An-Nasa’i, kisah Fatimah binti Abi Hubaisy).</li><li><b>Tidak punya kebiasaan dan tidak bisa membedakan</b>: haid enam atau tujuh hari setiap bulan, sebagaimana kebiasaan umum wanita (HR. Abu Dawud, Tirmidzi, dan Ahmad, kisah Hamnah binti Jahsy).</li></ul><p>Tata cara: membersihkan darah, memasang pembalut, berwudhu setelah masuk waktu setiap shalat fardhu, lalu segera shalat. Mandi cukup sekali saat haid berakhir. Jika kesulitan, boleh menjamak (Zuhur-Ashar, Maghrib-Isya) dengan satu kali mandi.</p><p class='dalil'>Penentuan awal dan akhir sering rumit, tanyakan ahli ilmu.</p>"],
+["Darah terputus-putus, keruh, dan cairan lain","<ul><li>Darah yang berhenti lalu keluar lagi dalam masa kebiasaan dihukumi haid. Ia tidak wajib shalat dan puasa pada masa itu.</li><li>Jika berhenti dengan tanda suci yang jelas lalu keluar lagi sebelum kebiasaan, dinilai kasus per kasus.</li><li>Keputihan bening dari rahim yang tidak berwarna: suci, tetapi membatalkan wudhu dan perlu dibersihkan.</li><li>Bercak kecil setelah suci: bukan haid (hadits Ummu Athiyyah).</li><li>Dalam hal ini Syaikh Ibnu Utsaimin memberi aturan rinci dan sebagian bersifat ijtihad. Konsultasikan jika berulang.</li></ul>"],
+["Hamil, menyusui, obat, dan kondisi medis","<ul><li><b>Darah saat hamil</b>: <span class='kh'>Khilaf</span> Sebagian ulama menyatakan bukan haid (hadits tentang istibra’, hamil tidak haid). Ulama lain menyatakan haid jika datang tepat pada kebiasaannya dengan ciri haid. Konsultasikan dengan ahli ilmu dan dokter.</li><li><b>Menyusui</b>: bisa mengalami haid; hukumnya sama.</li><li><b>Obat penunda atau pencegah haid</b>: boleh jika aman menurut dokter dan tidak merusak kesehatan atau kesuburan. Darah yang tetap keluar dengan obat tidak teratur dinilai sesuai ciri dan kebiasaan.</li><li><b>Pil KB dan sejenisnya</b>: darah akibat obat dinilai mengikuti ciri dan kebiasaan; bila tidak seperti haid, ia istihadhah.</li><li><b>Setelah operasi pengangkatan rahim</b>: cairan atau darah yang keluar bukan haid, tetap shalat dan puasa.</li><li>Pembalut atau tampon: tidak mengubah hukum, selama aman. Ahli ilmu menganjurkan membersihkan diri setiap hendak shalat bila perlu.</li></ul>"],
+["Nifas","<ul><li>Darah yang keluar setelah persalinan. Hukumnya seperti haid dalam larangan dan kewajiban, termasuk mandi.</li><li>Tidak ada batas minimal. Maksimal <b>empat puluh hari</b> (HR. Abu Dawud dan Tirmidzi dari Ummu Salamah, dan diamalkan para sahabat; Syaikh Ibnu Baz dan Syaikh Ibnu Utsaimin menguatkan).</li><li>Berhenti sebelum 40 hari: ia suci, mandi, dan shalat.</li><li>Darah masih keluar setelah 40 hari: ia mandi dan shalat, kecuali bila bertepatan dengan masa haid kebiasaannya, maka dihukumi haid.</li><li>Keguguran: jika janin sudah berbentuk manusia, darahnya nifas; jika belum, istihadhah. Ahli ilmu merinci usia kehamilan.</li></ul>"],
+["Talak dan iddah","<ul><li>Menalak istri saat haid haram (QS. Ath-Thalaq: 1; HR. Bukhari dan Muslim, kisah Ibnu Umar). Suami diperintah merujuknya lalu menalak saat suci sebelum disentuh, atau saat hamil.</li><li><span class='kh'>Khilaf</span> Jatuhnya talak itu: jumhur menjatuhkan; Syaikhul Islam Ibnu Taimiyyah dan Imam Ibnu Qayyim menguatkan tidak jatuh. Rujuklah ke ahli ilmu dan pengadilan.</li><li>Iddah wanita yang dicerai: tiga <i>quru’</i>. Menurut pendapat yang dikuatkan para ulama, <i>quru’</i> adalah <b>haid</b>, bukan suci (<span class='kh'>Khilaf</span> dengan Syafi’i dan Maliki).</li></ul>"],
+["Contoh kasus","<p><b>1. Suci sore hari.</b> Darah berhenti pukul 15.30, Maghrib pukul 18.00. Shalat apa yang wajib?<br>Ashar wajib: mandi, lalu shalat sebelum waktu habis. <span class='kh'>Khilaf</span> Dzuhur yang dijamak dengan Ashar: lebih hati-hati dikerjakan juga. Maghrib dan Isya dikerjakan pada waktunya.</p><p><b>2. Darah keluar lagi setelah suci.</b> Sudah suci dengan cairan putih, dua hari kemudian darah keluar lagi dalam masa kebiasaan.<br>Dihukumi haid kembali: berhenti shalat dan puasa, lalu mandi lagi setelah suci. Jika jauh di luar masa kebiasaan, tanyakan ahli ilmu.</p><p><b>3. Lebih lama dari biasa.</b> Kebiasaan 6 hari, kali ini 9 hari dan darah masih berciri haid.<br>Selama masih berciri haid dan belum berhenti, banyak ulama menghukuminya haid. Mandi dan shalat setelah benar-benar suci.</p><p><b>4. Darah terus-menerus yang sudah diketahui 20 hari.</b> Kebiasaan 7 hari, darah keluar 20 hari tanpa henti.<br>Haidnya 7 hari, selebihnya istihadhah. Mandi, lalu shalat dan puasa. Bersihkan darah, pasang pembalut, dan berwudhu setiap masuk waktu shalat. Hari-hari setelah kebiasaan yang sempat ditinggalkan shalat dan puasanya diqadha.</p><p><b>5. Darah belum berhenti dan belum tahu akan berapa lama.</b> Kebiasaan 7 hari, tetapi pada hari ke-8 darah masih keluar.<br>Hari 1 sampai 7 adalah haid. Setelah itu:</p><ul><li>Jika darah masih berciri haid (pekat, kehitaman, berbau), banyak ulama menyatakan ia tetap menahan diri sampai darah berhenti, selama masih dalam batas kewajaran sekitar 15 hari.</li><li>Jika darah berhenti sebelum hari ke-15, seluruhnya haid. Mandi, lalu shalat dan puasa.</li><li>Jika darah berubah menjadi merah segar dan encer (ciri istihadhah) setelah masa kebiasaan, segera mandi dan shalat.</li><li>Jika sampai sekitar hari ke-15 darah masih keluar, ia dihukumi istihadhah. Segera mandi, lalu shalat dan puasa. Hari ke-8 sampai ke-15 yang tadi ditinggalkan dihitung istihadhah, jadi shalat dan puasa pada hari itu diqadha.</li></ul><p class='dalil'>Perincian wanita yang darahnya melewati kebiasaan sering diperselisihkan, jadi tanyakan ustadzah atau ulama yang Anda percaya.</p><p><b>6. Haid menjelang Maghrib saat puasa.</b> Darah keluar 10 menit sebelum berbuka.<br>Puasa hari itu batal dan wajib diqadha, walau waktunya tinggal sebentar.</p><p><b>7. Suci setelah fajar saat Ramadhan.</b><br>Puasa hari itu tidak dihitung dan diqadha. Jika suci sebelum fajar, puasanya sah walau mandi setelah fajar.</p><p><b>8. Haid datang sebelum Maghrib, Ashar belum dikerjakan.</b><br>Maghrib tidak ada. Shalat Ashar yang belum dikerjakan padahal waktunya sudah cukup: mayoritas ulama mewajibkan qadha setelah suci, sebagian tidak. Lebih hati-hati: qadha.</p><p><b>9. Nifas berhenti hari ke-25.</b><br>Ia suci: mandi, lalu shalat dan berpuasa. Tidak perlu menunggu 40 hari.</p><p class='dalil'>Contoh ini untuk latihan. Kasus pribadi tetap ditanyakan kepada ahli ilmu.</p>"],
+["Kapan perlu ke dokter","<p>Aplikasi ini membahas hukum, bukan kesehatan. Dokter menilai kesehatan, ustadz atau ustadzah menilai hukum, dan keduanya bisa dikonsultasikan. Nabi ﷺ bersabda: berobatlah, wahai hamba Allah (HR. Abu Dawud dan Tirmidzi).</p><p><b>Segera ke dokter atau IGD:</b></p><ul><li>Pendarahan sangat banyak, misalnya pembalut penuh dalam satu jam atau kurang selama beberapa jam berturut-turut.</li><li>Pusing berat, pingsan, sesak napas, atau jantung berdebar bersama pendarahan.</li><li>Nyeri perut sangat hebat yang tidak reda, terutama jika sedang hamil atau mungkin hamil.</li><li>Pendarahan saat hamil.</li><li>Demam disertai keputihan berbau atau nyeri panggul.</li></ul><p><b>Periksakan dalam waktu dekat:</b></p><ul><li>Haid lebih dari 7 hari dan berulang.</li><li>Siklus terus-menerus lebih pendek dari 21 hari atau lebih panjang dari 35 hari.</li><li>Tidak haid 3 bulan berturut-turut padahal tidak hamil.</li><li>Pendarahan di luar masa haid atau setelah berhubungan.</li><li>Pendarahan setelah menopause.</li><li>Nyeri haid yang mengganggu aktivitas, atau gumpalan darah besar.</li><li>Belum pernah haid sampai usia 15 tahun.</li></ul><p class='dalil'>Ini informasi umum, bukan diagnosis, dan tidak menggantikan pemeriksaan dokter.</p>"],
+["Glosarium istilah","<ul><li><b>Haid:</b> darah alami wanita sehat pada waktu tertentu.</li><li><b>Nifas:</b> darah setelah persalinan, maksimal 40 hari.</li><li><b>Istihadhah:</b> darah penyakit di luar haid dan nifas.</li><li><b>Mu’tadah:</b> wanita yang punya kebiasaan haid tetap.</li><li><b>Mumayyizah:</b> wanita yang bisa membedakan darah haid dari darah istihadhah.</li><li><b>Al-qashshah al-baidha’:</b> cairan putih penanda suci.</li><li><b>Kudrah:</b> cairan keruh kecoklatan. <b>Shufrah:</b> cairan kekuningan. Sebelum suci keduanya dihukumi haid, setelah suci bukan.</li><li><b>Ghusl:</b> mandi wajib.</li><li><b>Tayamum:</b> bersuci dengan debu jika tidak ada air atau tidak mampu memakainya.</li><li><b>Qadha:</b> mengganti ibadah di luar waktunya.</li><li><b>Kaffarah:</b> tebusan atas pelanggaran tertentu.</li><li><b>Quru’:</b> kata yang dipakai dalam masa iddah, menurut pendapat yang dikuatkan para ulama berarti haid.</li><li><b>Jumhur:</b> mayoritas ulama.</li><li><b>Khilaf:</b> perbedaan pendapat di antara ulama.</li><li><b>Tarjih:</b> menguatkan satu pendapat berdasarkan dalil.</li><li><b>Ihtiyath:</b> sikap hati-hati dalam beramal.</li><li><b>Hadats besar:</b> keadaan yang mewajibkan mandi, seperti haid, nifas, dan junub.</li></ul>"],
+["Adab dan hikmah","<ul><li>Haid adalah ketetapan Allah, bukan aib, dan tidak mengurangi derajat wanita. Bagi yang bersabar dan menaati hukum Allah ada pahala.</li><li>Mempelajari hukum haid wajib bagi muslimah dan wali atau suami wajib mengajarkannya jika belum tahu.</li><li>Memperbanyak dzikir, doa, istighfar, sedekah, berbakti, dan membaca tafsir atau terjemah.</li><li>Pada zaman sahabat, para wanita tidak malu bertanya soal agama. Pertanyaan yang jujur lebih baik daripada menebak.</li></ul>"],
+["Daftar rujukan","<ul><li>Syaikhul Islam Ibnu Taimiyyah <i>rahimahullah</i>, <i>Majmu’ Fatawa</i>, 19/237 dan 26/191.</li><li>Syaikh Ibnu Utsaimin <i>rahimahullah</i>, <i>Majmu’ Fatawa wa Rasa’il</i>, 11/271; <i>Fatawa Nur ‘alad-Darb</i>; <i>Asy-Syarhul Mumti’</i>; <i>Risalah fid-Dima’ ath-Thabi’iyyah lin-Nisa’</i>.</li><li>Syaikh Ibnu Baz <i>rahimahullah</i>, <i>Majmu’ Fatawa</i>, 6/360 dan 10/209.</li><li>Lajnah Daimah, <i>Fatawa Lajnah Daimah</i>, 4/232 dan 4/136.</li><li>Shahih Bukhari dan Muslim; Sunan Abu Dawud, Tirmidzi, An-Nasa’i, dan Ibnu Majah.</li></ul><p class='dalil'>Periksa langsung nomor hadits dan kitab sebelum mengutip.</p>"]
+];
+const list=document.getElementById('list'),q=document.getElementById('q');
+function render(){
+  const k=q.value.trim().toLowerCase();
+  const r=topics.filter(t=>!k||(t[0]+t[1].replace(/<[^>]+>/g,' ')).toLowerCase().includes(k));
+  list.innerHTML=r.length?r.map(t=>`<details${k?' open':''}><summary>${t[0]}</summary><div class="body">${t[1]}</div></details>`).join(''):'<p class="empty">Tidak ada topik yang cocok. Coba kata kunci lain.</p>';
+}
+q.addEventListener('input',render);render();
+
+const $=id=>document.getElementById(id);
+const ls={get(k,f){try{const v=localStorage.getItem(k);return v?JSON.parse(v):f}catch(e){return f}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const DAY=864e5,pd=v=>v?new Date(v+'T00:00:00'):null,fmt=d=>d.toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'});
+const diff=(a,b)=>Math.round((b-a)/DAY),ul=a=>'<ul>'+a.map(x=>`<li>${x}</li>`).join('')+'</ul>';
+const res=(t,x,a,ok)=>`<div class="res${ok?' ok':''}"><strong>${t}</strong>${x}${a?ul(a):''}</div>`;
+const today=()=>{const n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate())};
+const TABS=['materi','cek','siklus','shalat','qadha','nifas'];
+function show(id){TABS.forEach(i=>$(i).hidden=i!==id);document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-selected',x.dataset.t===id))}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.t));
+
+/* Cek darah */
+const d=$('d'),k=$('k'),c=$('c'),cn=$('cn'),out=$('out');
+const AH=['Tidak shalat dan tidak berpuasa','Tidak thawaf, tidak jima’, tidak menyentuh mushaf langsung','Boleh dzikir, doa, dan membaca Al-Qur’an tanpa menyentuh mushaf','Setelah suci: mandi, lalu shalat. Puasa yang ditinggalkan diqadha, shalat tidak (<a href="#" data-go="Qadha shalat">rincian qadha shalat</a>)'];
+const AI=['Tetap shalat dan berpuasa','Bersihkan darah, pasang pembalut, berwudhu setelah masuk waktu setiap shalat fardhu','Mandi sekali ketika masa haid berakhir','Boleh menjamak jika kesulitan'];
+function check(){
+  const v=parseFloat(d.value),kb=parseFloat(k.value);
+  if(isNaN(v)||v<=0){out.innerHTML='';return}
+  const hasK=!isNaN(kb)&&kb>0;let t,x,a,ok=false;
+  if(v<=15){ok=true;
+    if(c.value==='i'&&!hasK){t='Kemungkinan istihadhah';x='Darah berciri istihadhah dan Anda belum punya kebiasaan haid. Jika muncul di luar waktu kebiasaan, ia dihukumi istihadhah.';a=AI}
+    else if(hasK&&v<=kb){t='Dalam masa kebiasaan: haid';x='Selama masih dalam kebiasaan Anda, darah ini dihukumi haid.';a=AH}
+    else if(hasK){t='Melebihi kebiasaan, masih wajar';x=c.value==='i'?'Darah sudah berciri istihadhah. Jika cirinya berubah setelah masa kebiasaan, kelebihannya biasanya dinilai istihadhah. Konsultasikan.':'Selama darah masih berciri haid dan belum berhenti, banyak ulama (termasuk Syaikh Ibnu Utsaimin) tetap menghukuminya haid. Jika darah terus keluar sampai sekitar hari ke-15, ia dihukumi istihadhah: segera mandi dan shalat, dan hari yang ditinggalkan setelah masa kebiasaan diqadha (tanyakan ustadzah).';a=c.value==='i'?AI:AH}
+    else{t='Kemungkinan haid';x='Belum ada patokan kebiasaan. Jika darah berciri haid, dihukumi haid sampai berhenti. Catat lamanya di tab Siklus.';a=AH}
+  }else{a=AI;t='Melewati kebiasaan umum: ada istihadhah';
+    x=hasK?`Karena tidak ada batas pasti, 15 hari dipakai sebagai patokan kewajaran. Haid Anda sebanyak kebiasaan (${kb} hari), selebihnya istihadhah (HR. Muslim, kisah Ummu Habibah).`:c.value!=='x'?'Tanpa kebiasaan tetap, gunakan ciri darah: pekat kehitaman adalah haid, selain itu istihadhah (HR. Abu Dawud dan An-Nasa’i).':'Tanpa kebiasaan dan ciri yang jelas, haidnya enam atau tujuh hari setiap bulan, sisanya istihadhah (hadits Hamnah binti Jahsy).'}
+  if(cn.value==='h')x+=' Catatan hamil: ulama berbeda pendapat apakah darah saat hamil haid. Konsultasikan dengan ahli ilmu dan dokter.';
+  if(cn.value==='o')x+=' Catatan obat atau KB: darah akibat obat dinilai dari ciri dan kebiasaan; bila tidak seperti haid, ia istihadhah.';
+  out.innerHTML=res(t,x,a,ok)}
+[d,k,c,cn].forEach(e=>e.addEventListener('input',check));
+
+/* Siklus */
+let cyc=ls.get('cyc',[]);
+$('add').onclick=()=>{const s=$('cs').value,e=$('ce').value;
+  if(!s||!e||pd(e)<pd(s)){$('cm').textContent='Isi tanggal mulai dan tanggal berhenti dengan benar.';return}
+  cyc.push({s,e});cyc.sort((a,b)=>a.s<b.s?1:-1);ls.set('cyc',cyc);$('cm').textContent='';$('cs').value=$('ce').value='';rc()};
+$('cl').onclick=ev=>{const i=ev.target.dataset.i;if(i!==undefined){cyc.splice(+i,1);ls.set('cyc',cyc);rc()}};
+function rc(){
+  const L=cyc.map(x=>diff(pd(x.s),pd(x.e))+1);
+  $('cl').innerHTML=cyc.length?cyc.map((x,i)=>`<li>${fmt(pd(x.s))} sampai ${fmt(pd(x.e))}: ${L[i]} hari<button class="lk" data-i="${i}">Hapus</button></li>`).join(''):'<li class="note">Belum ada catatan.</li>';
+  if(!cyc.length){$('cst').innerHTML='';return}
+  const r=L.slice(0,6),avg=Math.round(r.reduce((a,b)=>a+b,0)/r.length),mn=Math.min(...r),mx=Math.max(...r);
+  let h=`Kebiasaan Anda sekitar <b>${avg} hari</b> (rentang ${mn} sampai ${mx} hari, dari ${r.length} catatan terakhir).`;
+  if(cyc.length>1){const g=[];for(let i=0;i<Math.min(cyc.length-1,6);i++)g.push(diff(pd(cyc[i+1].s),pd(cyc[i].s)));
+    const ag=Math.round(g.reduce((a,b)=>a+b,0)/g.length),nx=new Date(pd(cyc[0].s).getTime()+ag*DAY);
+    h+=` Jarak antar haid sekitar ${ag} hari; perkiraan haid berikutnya sekitar ${fmt(nx)}.`}
+  $('cst').innerHTML=res('Ringkasan kebiasaan',h+'<br><button class="btn" id="use">Pakai di Cek darah</button>',null,true);
+  $('use').onclick=()=>{k.value=avg;show('cek');check()}}
+rc();
+
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-go]');if(!a)return;e.preventDefault();q.value=a.dataset.go;render();show('materi')});
+
+/* Qadha puasa */
+const Q=ls.get('qd',{});['qt','qd'].forEach(i=>{if(Q[i]!==undefined)$(i).value=Q[i]});if(Q.qr)$('qr').value=Q.qr;
+function qc(){
+  const t=parseInt($('qt').value),dn=parseInt($('qd').value)||0;
+  ls.set('qd',{qt:$('qt').value,qd:$('qd').value,qr:$('qr').value});
+  if(isNaN(t)||t<0){$('qo').innerHTML='';return}
+  const rem=Math.max(0,t-dn),left=diff(today(),pd($('qr').value)||today());
+  if(rem===0){$('qo').innerHTML=res('Qadha sudah lunas','Semua puasa yang ditinggalkan sudah diganti. Semoga Allah menerimanya.',null,true);return}
+  if(left<=0){$('qo').innerHTML=res(`Sisa ${rem} hari`,'Tanggal Ramadhan yang Anda isi sudah tiba atau terlewat. Segera qadha dan tanyakan ahli ilmu tentang kewajiban tambahan jika tertunda.',['Kerjakan secepatnya, tidak perlu menunggu hari tertentu']);return}
+  const wk=Math.ceil(rem/(left/7)),fit=wk<=7;
+  $('qo').innerHTML=res(`Sisa ${rem} hari qadha`,`Ramadhan berikutnya ${left} hari lagi.`,fit?[`Perlu sekitar ${wk} hari puasa per minggu agar selesai sebelum Ramadhan`,'Senin dan Kamis cocok sebagai hari qadha rutin']:['Waktu tidak cukup untuk menuntaskan semuanya sebelum Ramadhan','Mulailah segera dan puasa sebanyak mungkin, lalu tanyakan ahli ilmu tentang sisanya'],fit)}
+$('qp').onclick=()=>{$('qd').value=(parseInt($('qd').value)||0)+1;qc()};
+['qt','qd','qr'].forEach(i=>$(i).addEventListener('input',qc));qc();
+
+/* Nifas */
+const N=ls.get('nf',{});if(N.l)$('nl').value=N.l;if(N.b)$('nb').value=N.b;
+function nc(){
+  const l=pd($('nl').value),b=pd($('nb').value);ls.set('nf',{l:$('nl').value,b:$('nb').value});
+  if(!l){$('no').innerHTML='';return}
+  const T=today(),end=new Date(l.getTime()+39*DAY);
+  if(b){const n=diff(l,b)+1;
+    if(n<1){$('no').innerHTML='<p class="err">Tanggal berhenti tidak boleh sebelum tanggal melahirkan.</p>';return}
+    $('no').innerHTML=n<=40?res(`Nifas berlangsung ${n} hari`,'Darah berhenti sebelum atau pada hari ke-40, maka Anda suci.',['Mandi, lalu shalat dan berpuasa kembali','Jika darah keluar lagi sebelum hari ke-40, umumnya dihukumi nifas lagi','Puasa yang ditinggalkan selama nifas diqadha'],true):res(`Darah berhenti setelah hari ke-${n}`,'Batas nifas 40 hari sudah lewat.',['Mandi dan shalat setelah hari ke-40','Pengecualian: jika bertepatan dengan masa haid kebiasaan Anda, dihukumi haid. Tanyakan ahli ilmu'])}
+  else{const n=diff(l,T)+1;
+    if(n<1){$('no').innerHTML='<p class="err">Tanggal melahirkan belum tiba.</p>';return}
+    $('no').innerHTML=n<=40?res(`Hari ke-${n} nifas`,`Sisa maksimal ${40-n} hari, paling lambat berakhir ${fmt(end)}.`,['Berlaku larangan seperti haid','Jika darah berhenti kapan saja sebelum hari ke-40, segera mandi dan shalat (<a href="#" data-go="Qadha shalat">rincian qadha shalat</a>)','Tidak ada batas minimal nifas'],true):res(`Hari ke-${n}: lewat 40 hari`,'Nifas maksimal 40 hari.',['Mandi dan mulai shalat serta berpuasa','Pengecualian: bertepatan dengan masa haid kebiasaan, dihukumi haid. Tanyakan ahli ilmu'])}}
+['nl','nb'].forEach(i=>$(i).addEventListener('input',nc));nc();
+
+/* Shalat saat suci */
+const TI=['fj','sy','dz','as','mg','is'],W=ls.get('wk',{});TI.forEach(i=>{if(W[i])$(i).value=W[i]});
+const tm=v=>{if(!v)return null;const[a,b]=v.split(':');return +a*60+ +b};
+function pc(){
+  const o={};TI.forEach(i=>o[i]=$(i).value);ls.set('wk',o);
+  const t=tm($('pt').value),T=TI.map(i=>tm($(i).value));
+  if(t==null||T.includes(null)){$('po').innerHTML='';return}
+  const[fj,sy,dz,as,mg,is]=T,r=parseInt($('pr').value)||2;
+  const Wn=[['Subuh',fj,sy],['Dzuhur',dz,as],['Ashar',as,mg],['Maghrib',mg,is],['Isya',is,fj+1440]].map(([n,a,b])=>[n,a,b<=a?b+1440:b]);
+  let f=null,tt=t;for(const w of Wn){for(const x of [t,t+1440])if(x>=w[1]&&x<w[2]){f=w;tt=x}}
+  const m=$('pm').value;
+  if(!f){$('po').innerHTML=res('Di luar waktu shalat fardhu',m==='s'?'Tidak ada shalat yang waktunya sedang berjalan.':'Tidak ada shalat tertinggal pada waktu ini.',m==='s'?['Kerjakan shalat berikutnya saat masuk waktu']:null);return}
+  const rem=f[2]-tt,jm={Ashar:'Dzuhur',Isya:'Maghrib'}[f[0]];
+  if(m==='s'){
+    $('po').innerHTML=rem>=r?res(`Wajib mengerjakan ${f[0]}`,`Waktu ${f[0]} tersisa ${rem} menit, cukup untuk satu rakaat atau lebih (HR. Bukhari dan Muslim).`,['Segera mandi, lalu shalat sebelum waktu habis'].concat(jm?[`Khilaf: ${jm} yang bisa dijamak dengan ${f[0]}. Lebih hati-hati dengan menunaikannya juga`]:[]),true):res(`${f[0]} tidak wajib`,`Waktu ${f[0]} tersisa ${rem} menit, kurang dari satu rakaat.`,['Mandi, lalu kerjakan shalat berikutnya saat masuk waktu'])}
+  else{$('po').innerHTML=res(`Haid datang di waktu ${f[0]}`,`Sudah ${tt-f[1]} menit sejak masuk waktu ${f[0]}.`,['Jika sudah shalat: tidak ada yang perlu diqadha',`Jika belum shalat ${f[0]} padahal waktunya cukup: mayoritas ulama dan Lajnah Daimah mewajibkan qadha setelah suci. Sebagian ulama tidak mewajibkannya jika tidak menunda-nunda. Lebih hati-hati dengan mengqadhanya`],true)}}
+['pm','pt','pr',...TI].forEach(i=>$(i).addEventListener('input',pc));pc();
+
+function hitungWaktu(date,lat,lng,tz,metode){
+  const R=Math.PI/180,fx=h=>((h%24)+24)%24,fa=a=>((a%360)+360)%360;
+  const sin=x=>Math.sin(x*R),cos=x=>Math.cos(x*R),tan=x=>Math.tan(x*R);
+  const asin=x=>Math.asin(x)/R,acos=x=>Math.acos(x)/R,atan2=(y,x)=>Math.atan2(y,x)/R,acot=x=>Math.atan(1/x)/R;
+  let Y=date.getFullYear(),M=date.getMonth()+1;const d=date.getDate();
+  if(M<=2){Y--;M+=12}
+  const A=Math.floor(Y/100),B=2-A+Math.floor(A/4);
+  const J0=Math.floor(365.25*(Y+4716))+Math.floor(30.6001*(M+1))+d+B-1524.5-lng/360;
+  const sun=jd=>{const D=jd-2451545,g=fa(357.529+0.98560028*D),q=fa(280.459+0.98564736*D),L=fa(q+1.915*sin(g)+0.02*sin(2*g)),e=23.439-3.6e-7*D,RA=fx(atan2(cos(e)*sin(L),cos(L))/15);return{decl:asin(sin(e)*sin(L)),eqt:q/15-RA}};
+  const noon=t=>fx(12-sun(J0+t).eqt);
+  const ang=(a,t,ccw)=>{const dc=sun(J0+t).decl,x=(-sin(a)-sin(dc)*sin(lat))/(cos(dc)*cos(lat)),h=acos(Math.max(-1,Math.min(1,x)))/15;return noon(t)+(ccw?-h:h)};
+  const asr=(f,t)=>{const dc=sun(J0+t).decl;return ang(-acot(f+tan(Math.abs(lat-dc))),t)};
+  const kem=metode==='kemenag',fj=kem?20:18.5,is=18;
+  const adj=h=>h+tz-lng/15;
+  let T={subuh:ang(fj,5/24,true),terbit:ang(0.833,6/24,true),dzuhur:noon(.5),ashar:asr(1,13/24),maghrib:ang(0.833,18/24),isya:ang(is,18/24)};
+  Object.keys(T).forEach(k=>T[k]=adj(T[k]));
+  if(!kem)T.isya=T.maghrib+1.5;
+  const ih=kem?{subuh:2,terbit:-2,dzuhur:2,ashar:2,maghrib:2,isya:2}:{};
+  const o={};
+  for(const k in T){const m=Math.round(T[k]*60+(ih[k]||0));const mm=((m%1440)+1440)%1440;o[k]=String(Math.floor(mm/60)).padStart(2,'0')+':'+String(mm%60).padStart(2,'0')}
+  return o;
+}
+
+const KOTA=[['Banda Aceh',5.5483,95.3238,7],['Medan',3.5952,98.6722,7],['Pekanbaru',0.5071,101.4478,7],['Batam',1.0456,104.0305,7],['Padang',-0.9471,100.4172,7],['Palembang',-2.9761,104.7754,7],['Bandar Lampung',-5.3971,105.2668,7],['Jakarta',-6.2088,106.8456,7],['Bandung',-6.9175,107.6191,7],['Semarang',-6.9667,110.4167,7],['Yogyakarta',-7.7956,110.3695,7],['Surakarta',-7.5666,110.8167,7],['Surabaya',-7.2575,112.7521,7],['Malang',-7.9666,112.6326,7],['Pontianak',-0.0263,109.3425,7],['Banjarmasin',-3.3194,114.5908,8],['Balikpapan',-1.2379,116.8529,8],['Samarinda',-0.5022,117.1536,8],['Makassar',-5.1477,119.4327,8],['Manado',1.4748,124.8421,8],['Denpasar',-8.6705,115.2126,8],['Mataram',-8.5833,116.1167,8],['Kupang',-10.1772,123.607,8],['Ambon',-3.6954,128.1814,9],['Jayapura',-2.5337,140.7181,9],['Makkah',21.4225,39.8262,3]];
+const kt=$('kt'),mt=$('mt'),pj=$('pj');let cur=null;
+KOTA.forEach((c,i)=>kt.add(new Option(c[0],i)));
+const LC=ls.get('loc',{});if(LC.m)mt.value=LC.m;
+function ulang(){
+  if(!cur)return;
+  const r=hitungWaktu(today(),cur.lat,cur.lng,cur.tz,mt.value),M={fj:'subuh',sy:'terbit',dz:'dzuhur',as:'ashar',mg:'maghrib',is:'isya'};
+  Object.keys(M).forEach(i=>$(i).value=r[M[i]]);
+  pj.textContent=`Jadwal ${fmt(today())} untuk ${cur.label}. Ini perkiraan hitungan: selisih 1 sampai 3 menit dari jadwal masjid itu wajar, dan Anda tetap bisa mengubah angkanya.`;
+  pc()}
+function simpanLoc(o){ls.set('loc',Object.assign({m:mt.value},o))}
+kt.onchange=()=>{const c=KOTA[kt.value];if(!c)return;cur={lat:c[1],lng:c[2],tz:c[3],label:c[0]};simpanLoc({k:kt.value});ulang()};
+mt.onchange=()=>{LC.m=mt.value;const o=ls.get('loc',{});o.m=mt.value;ls.set('loc',o);ulang()};
+$('gp').onclick=()=>{
+  const gagal=()=>{pj.textContent='Lokasi tidak dapat diakses. Pilih kota terdekat dari daftar.'};
+  if(!navigator.geolocation){gagal();return}
+  pj.textContent='Mencari lokasi...';
+  navigator.geolocation.getCurrentPosition(p=>{
+    const la=Math.round(p.coords.latitude*100)/100,lo=Math.round(p.coords.longitude*100)/100;
+    cur={lat:la,lng:lo,tz:-new Date().getTimezoneOffset()/60,label:'lokasi Anda'};kt.value='';simpanLoc({g:1,lat:la,lng:lo});ulang()},gagal,{timeout:10000})};
+if(LC.k!==undefined&&KOTA[LC.k]){kt.value=LC.k;const c=KOTA[LC.k];cur={lat:c[1],lng:c[2],tz:c[3],label:c[0]};ulang()}
+else if(LC.g){cur={lat:LC.lat,lng:LC.lng,tz:-new Date().getTimezoneOffset()/60,label:'lokasi Anda'};ulang()}
+
+/* Cadangan data */
+const DR=/^\d{4}-\d{2}-\d{2}$/,bm=$('bm');let DL=null;
+DL={save:async({filename,data})=>{const u=URL.createObjectURL(new Blob([data],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000)}};$('bk').hidden=false;
+$('bk').onclick=async()=>{
+  if(!DL)return;
+  const t=today(),p=n=>String(n).padStart(2,'0'),nm=`${t.getFullYear()}-${p(t.getMonth()+1)}-${p(t.getDate())}`;
+  const o={app:'fiqih-haid',v:1,date:nm,cyc,qd:{qt:$('qt').value,qd:$('qd').value,qr:$('qr').value},nf:{l:$('nl').value,b:$('nb').value},wk:Object.fromEntries(TI.map(i=>[i,$(i).value]))};
+  try{await DL.save({filename:`cadangan-fiqih-haid-${nm}.json`,data:JSON.stringify(o,null,1)});bm.textContent='Cadangan disimpan. Simpan berkasnya di tempat yang aman.'}
+  catch(e){bm.textContent=e&&e.code==='declined'?'Penyimpanan dibatalkan.':'Cadangan tidak dapat disimpan di tampilan ini. Coba buka di peramban atau di komputer.'}};
+$('rs').onclick=()=>$('rf').click();
+$('hp').onclick=()=>{$('hc').hidden=false};
+$('hn').onclick=()=>{$('hc').hidden=true};
+$('hy').onclick=()=>{
+  cyc=[];rc();
+  ['qt','qd','nl','nb','pt'].forEach(i=>$(i).value='');$('qr').value='2027-02-08';
+  TI.forEach(i=>$(i).value='');kt.value='';cur=null;pj.textContent='';
+  qc();nc();pc();
+  ['cyc','qd','nf','wk','loc'].forEach(n=>{try{localStorage.removeItem(n)}catch(e){}});
+  $('hc').hidden=true;bm.textContent='Semua data di perangkat ini sudah dihapus.'};
+$('rf').onchange=async()=>{
+  const f=$('rf').files[0];$('rf').value='';if(!f)return;
+  try{
+    if(f.size>1e6)throw 0;
+    const o=JSON.parse(await f.text());
+    if(!o||o.app!=='fiqih-haid')throw 0;
+    if(Array.isArray(o.cyc)){cyc=o.cyc.filter(x=>x&&DR.test(x.s)&&DR.test(x.e)&&x.e>=x.s).map(x=>({s:x.s,e:x.e}));cyc.sort((a,b)=>a.s<b.s?1:-1);ls.set('cyc',cyc);rc()}
+    if(o.qd&&typeof o.qd==='object'){['qt','qd'].forEach(i=>{const v=String(o.qd[i]??'');$(i).value=/^\d{1,5}$/.test(v)?v:''});$('qr').value=DR.test(o.qd.qr)?o.qd.qr:$('qr').value;qc()}
+    if(o.nf&&typeof o.nf==='object'){$('nl').value=DR.test(o.nf.l)?o.nf.l:'';$('nb').value=DR.test(o.nf.b)?o.nf.b:'';nc()}
+    if(o.wk&&typeof o.wk==='object'){TI.forEach(i=>{$(i).value=/^\d\d:\d\d$/.test(o.wk[i])?o.wk[i]:''});pc()}
+    bm.textContent='Data berhasil dipulihkan.';
+  }catch(e){bm.textContent='Berkas tidak dikenali. Pilih berkas cadangan dari aplikasi ini (berakhiran .json).'}};
+</script>
+</body>
+</html>
